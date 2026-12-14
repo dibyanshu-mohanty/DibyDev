@@ -18,6 +18,8 @@ const urbanist = Urbanist({
 });
 
 export const metadata: Metadata = {
+  // Absolute base for og:image / twitter:image. Without it a non-Vercel build emits http://localhost:3000.
+  metadataBase: new URL("https://diby.xyz"),
   title: "Dibyanshu Mohanty | Product Engineer",
   description:
     "I am a Mobile Engineer currently working as a Founding engineer at MoMoney and I love building quality problem-driven scalable software products. Entrepreneur by spirit, love talking reading discussing about startups and ideas.",

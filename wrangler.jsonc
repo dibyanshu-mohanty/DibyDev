@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Static site: `next build` exports to out/, served by Workers Static Assets (no Worker script).
+  "name": "diby-dev",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "out",
+    "not_found_handling": "404-page"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
